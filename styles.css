@@ -302,3 +302,52 @@ footer small {
     display: flex;
   }
 }
+img.avatar {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: top;
+}
+
+.medico img.avatar {
+  width: 280px;
+  border-radius: 48px 8px;
+}
+
+#perfil img.avatar {
+  width: 320px;
+  border-radius: 160px 16px;
+}
+
+.mapa {
+  width: 100%;
+  height: 380px;
+  border: 0;
+  border-radius: 48px 4px;
+}
+.carrossel {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  gap: 1.5rem;
+  overflow-x: auto;
+  padding: 1.5rem;
+  cursor: grab;
+  user-select: none;
+}
+
+.carrossel blockquote {
+  flex: 0 0 min(300px, 85%);
+}
+
+.carrossel blockquote p:first-child {
+  color: #f5a800;
+  font-size: 1.4rem;
+}
+
+.carrossel small {
+  display: block;
+  color: var(--cinza);
+}

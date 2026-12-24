@@ -1,6 +1,4 @@
-/* ==========================================================================
-   Configurações Gerais
-   ========================================================================== */
+/*  Configurações Gerais */
 const CLINICA_WHATSAPP = "5500000000000";
 
 /* Lista de Médicos */
@@ -8,6 +6,7 @@ const MEDICOS = [
   {
     id: "ana",
     nome: "Dra. Ana Silvia Machado",
+    foto: "img/ana.jpeg",
     especialidade: "Endocrinologista",
     crm: "CRM-PR 18647",
     rqe: "RQE 18955",

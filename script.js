@@ -9,6 +9,10 @@ const iniciais = (nome) =>
     .map((p) => p[0])
     .join("");
 
+const avatar = m => m.foto
+  ? `<img class="avatar" src="${m.foto}" alt="Foto de ${m.nome}">`
+  : `<div class="avatar" aria-hidden="true">${iniciais(m.nome)}</div>`;
+
 /* 2. Links do WhatsApp */
 
 document.querySelectorAll("[data-zap]").forEach((a) => {
@@ -46,7 +50,7 @@ if (lista) {
   lista.innerHTML = MEDICOS.map(
     (m) => `
       <a class="medico" href="medico.html?id=${m.id}">
-        <div class="avatar" aria-hidden="true">${iniciais(m.nome)}</div>
+        <div class="avatar" aria-hidden="true">${avatar(m)}</div>
         <h3>${m.nome}</h3>
         <p>
           ${m.especialidade}<br>
@@ -74,7 +78,7 @@ if (perfil) {
     document.title = `${medico.nome} | Clínica Santa Margarida`;
 
     perfil.innerHTML = `
-      <div class="avatar" aria-hidden="true">${iniciais(medico.nome)}</div>
+       ${avatar(medico)}
       <h1>${medico.nome}</h1>
       <p>${medico.especialidade} | ${medico.crm} | ${medico.rqe}</p>
 
