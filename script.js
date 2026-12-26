@@ -50,7 +50,7 @@ if (lista) {
   lista.innerHTML = MEDICOS.map(
     (m) => `
       <a class="medico" href="medico.html?id=${m.id}">
-        <div class="avatar" aria-hidden="true">${avatar(m)}</div>
+        ${avatar(m)}
         <h3>${m.nome}</h3>
         <p>
           ${m.especialidade}<br>
@@ -106,3 +106,33 @@ if (perfil) {
     `;
   }
 }
+
+document.querySelectorAll(".carrossel").forEach((c) => {
+  let inicio = 0,
+    posicao = 0,
+    arrastou = false;
+
+  c.addEventListener("dragstart", (e) => e.preventDefault());
+
+  c.addEventListener("pointerdown", (e) => {
+    inicio = e.clientX;
+    posicao = c.scrollLeft;
+    arrastou = false;
+  });
+
+  c.addEventListener("pointermove", (e) => {
+    if (e.pointerType !== "mouse" || e.buttons !== 1) return;
+
+    const distancia = e.clientX - inicio;
+    if (Math.abs(distancia) > 5) arrastou = true;
+    if (arrastou) c.scrollLeft = posicao - distancia;
+  });
+
+  c.addEventListener(
+    "click",
+    (e) => {
+      if (arrastou && e.detail) e.preventDefault();
+    },
+    true
+  );
+});

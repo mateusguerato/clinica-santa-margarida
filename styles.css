@@ -183,10 +183,6 @@ nav a {
   border-radius: var(--petala);
 }
 
-.merito {
-  border-top: 3px solid var(--broto);
-  padding-top: 1rem;
-}
 
 .lista {
   list-style: none;
@@ -350,4 +346,65 @@ img.avatar {
 .carrossel small {
   display: block;
   color: var(--cinza);
+}
+details.zap {
+  border: 0;
+  padding: 0;
+  box-shadow: none;
+}
+
+.zap summary {
+  list-style: none;
+  box-shadow: 0 4px 14px #0004;
+}
+
+.zap summary::-webkit-details-marker {
+  display: none;
+}
+
+.zap-opcoes {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + .5rem);
+  width: max-content;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px #0004;
+  overflow: hidden;
+}
+
+.zap-opcoes a {
+  display: block;
+  padding: .8rem 1.2rem;
+}
+
+.zap-opcoes a:hover {
+  background: var(--areia);
+}
+details.escolha {
+  position: relative;
+  display: inline-block;
+  border: 0;
+  padding: 0;
+}
+
+.escolha summary {
+  list-style: none;
+}
+
+.escolha summary::-webkit-details-marker {
+  display: none;
+}
+
+.escolha .zap-opcoes {
+  top: calc(100% + .5rem);
+  bottom: auto;
+  left: 0;
+  right: auto;
+  max-width: calc(100vw - 2.5rem);
+  z-index: 4;
+}
+
+.carrossel .medico {
+  flex: 0 0 min(330px, 85%);
 }
