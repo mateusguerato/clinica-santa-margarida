@@ -18,6 +18,7 @@ const MEDICOS = [
   {
     id: "Mariana",
     nome: "Dra. Mariana Yoshii",
+    foto: "img/mariana.jpeg",
     especialidade: "Endocrinologista",
     crm: "CRM-PR 00001",
     rqe: "RQE 27297",
@@ -29,7 +30,8 @@ const MEDICOS = [
   {
     id: "Fernanda",
     nome: "Dra. Fernanda S. N. Osugue",
-    especialidade: "Endocrinologia",
+    foto: "img/fernandaO.jpeg",
+    especialidade: "Endocrinologista",
     crm: "CRM-PR 40062",
     rqe: "RQE 23759",
     formacao: "Medicina pela Faculdade de Medicina de Valença (2007). Pós-graduada em Endocrinologia do Instituto Estadual de Diabetes e Endocrinologia (IEDE) Luiz Capriglione/ Pontifícia Universidade Católica do Rio de Janeiro concluída em 2009. Médica pesquisadora colaboradora do Laboratório de Investigação em Metabologia e Diabetes (LIMED)/Gastrocentro-UNICAMP desde fevereiro de 2010. Mestra em Ciências na área de Clínica Médica pela Faculdade de Ciências Médicas da Universidade Estadual de Campinas - UNICAMP concluído em abril de 2014.",
@@ -40,6 +42,7 @@ const MEDICOS = [
   {
     id: "Gustavo",
     nome: "Dr. Gustavo Osugue",
+    foto: "img/gustavo.jpeg",
     especialidade: "Neurocirurgião",
     crm: "CRM-PR 00000",
     rqe: "RQE 00000",
