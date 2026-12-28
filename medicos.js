@@ -47,5 +47,16 @@ const MEDICOS = [
     consulta: "Sobre a consulta.",
     atendimento: "Particular e convênios",
     whatsapp: "5543991843940"
+  },
+  {
+    id: "Fernanda2",
+    nome: "Dra. Fernanda Batista",
+    especialidade: "Pneumologista",
+    crm: "CRM-PR 43252",
+    rqe: "RQE 38950",
+    formacao: "Médica Pneumologista formada pela PUCPR, residência em Clinica Médica pelo HRPP-SP e Pneumologia pela HU-UEL",
+    consulta: "Consulta de Pneumologia, Teleconsulta, Consulta de clinica médica, Acompanhamento BIPAP e CPAP, Avaliação de tosse, Exame espirometria, Orientação da cessação do tabagismo (parar de fumar), Provas de função pulmonar, Risco cirúrgico pulmonar, Tratamento de apnéia do sono, Tratamento de asma, Tratamento de bronquite, Tratamento de doença pulmonar obstrutiva crônica (DPOC), Tratamento de tabagismo, Tratamento para hipertensão pulmonar, Tratamento para TEP crônico.",
+    atendimento: "Particular e FUSEX - Exército Brasileiro",
+    whatsapp: "5543988140050"
   }
 ];
