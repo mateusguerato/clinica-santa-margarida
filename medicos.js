@@ -10,9 +10,9 @@ const MEDICOS = [
     especialidade: "Endocrinologista",
     crm: "CRM-PR 18647",
     rqe: "RQE 18955",
-    formacao: "Universidade Estadual de Londrina (UEL)",
-    consulta: "Avaliação e acompanhamento da saúde do coração. Terças e quintas.",
-    atendimento: "Particular e convênios",
+    formacao: "Médica pela Universidade Estadual de Londrina (UEL), residência em Clinica Médica UEL e Endocrinologia pela UFSC",
+    consulta: "Endocrinologia baseada em evidências, ética e respeito ao indivíduo. Procuro tratar meus pacientes como se fossem únicos e não só mais uma patologia aprendida nos livros.",
+    atendimento: "Particular e convênio Unimed",
     whatsapp: "5543988140050",
   },
   {
@@ -24,7 +24,7 @@ const MEDICOS = [
     formacao: "Universidade Federal do Paraná (UFPR)",
     consulta: "Antendimento individualizado com foco na sua saúde hormonal e emagrecimento.",
     atendimento: "Somente particular",
-    whatsapp: "5500000000000",
+    whatsapp: "5543988140050",
   },
   {
     id: "Fernanda",
